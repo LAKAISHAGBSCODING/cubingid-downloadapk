@@ -6,7 +6,7 @@
 
 <h3 align="center"><a href="https://github.com/LAKAISHAGBSCODING/cubingid-downloadapk/raw/main/cubingid.apk">Unduh APK</a></h3>
 
-<p align="center">Versi 0.4.0</p>
+<p align="center">Versi 0.4.1</p>
 
 ## Cara pasang
 
@@ -22,6 +22,10 @@ Perlu Android 7 ke atas dengan prosesor 64-bit (arm64). Ukurannya sekitar 18 MB.
 - Unggah foto, rekam dengan kamera, lalu simpan atau bagikan hasilnya.
 - Timer latihan tetap bisa dipakai saat tidak ada internet.
 - Smart cube dan timer Bluetooth dibuka lewat Chrome.
+
+## Masuk dengan akun Google
+
+Login Google belum bisa di dalam aplikasi. Ketuk **Lupa password?**, isi email Google-mu, buat password dari link yang dikirim, lalu masuk dengan email itu. Cukup sekali.
 
 ## Memperbarui
 
