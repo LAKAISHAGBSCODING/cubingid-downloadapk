@@ -4,7 +4,9 @@
 
 <p align="center">Timer latihan, Daily Race, dan papan peringkat dalam satu aplikasi.</p>
 
-<h3 align="center"><a href="https://github.com/LAKAISHAGBSCODING/cubingid-downloadapk/releases/latest/download/cubingid.apk">Unduh APK</a></h3>
+<h3 align="center"><a href="https://github.com/LAKAISHAGBSCODING/cubingid-downloadapk/raw/main/cubingid.apk">Unduh APK</a></h3>
+
+<p align="center">Versi 0.3.0</p>
 
 ## Cara pasang
 
@@ -26,5 +28,3 @@ Daftar akun baru di [cubing.id/register](https://cubing.id/register).
 ## Memperbarui
 
 Aplikasi ini masih versi coba. Kalau versi baru tidak bisa dipasang, hapus dulu versi lamanya. Riwayat latihan di HP ikut terhapus, tapi hasil Daily Race tetap aman di akunmu.
-
-Semua versi ada di [halaman rilis](https://github.com/LAKAISHAGBSCODING/cubingid-downloadapk/releases).
