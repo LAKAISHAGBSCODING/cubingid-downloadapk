@@ -2,11 +2,11 @@
 
 <h1 align="center">Cubing.id untuk Android</h1>
 
-<p align="center">Timer latihan, Daily Race, dan papan peringkat dalam satu aplikasi.</p>
+<p align="center">Lomba, Daily Race, Race Online, latihan, dan semua fitur Cubing.id dalam satu aplikasi.</p>
 
 <h3 align="center"><a href="https://github.com/LAKAISHAGBSCODING/cubingid-downloadapk/raw/main/cubingid.apk">Unduh APK</a></h3>
 
-<p align="center">Versi 0.3.0</p>
+<p align="center">Versi 0.4.0</p>
 
 ## Cara pasang
 
@@ -14,16 +14,14 @@
 2. Buka file `cubingid.apk` yang sudah terunduh.
 3. Kalau muncul peringatan, izinkan browser memasang aplikasi, lalu ketuk **Pasang**.
 
-Perlu Android 7 ke atas dengan prosesor 64-bit (arm64). Ukurannya sekitar 19 MB.
+Perlu Android 7 ke atas dengan prosesor 64-bit (arm64). Ukurannya sekitar 18 MB.
 
 ## Isi aplikasi
 
-- **Latihan:** 10 cabang, inspeksi 15 detik, Ao5 dan Ao12. Bisa tanpa internet dan tanpa akun.
-- **Daily Race:** scramble yang sama untuk semua peserta, setiap hari.
-- **Peringkat:** papan Daily Race hari ini dan hari sebelumnya.
-- Fitur lain seperti lomba, Race Online, dan Duel Rekor dibuka lewat [cubing.id](https://cubing.id).
-
-Daftar akun baru di [cubing.id/register](https://cubing.id/register).
+- Semua fitur [cubing.id](https://cubing.id) dengan tampilan yang sama, langsung di dalam aplikasi.
+- Unggah foto, rekam dengan kamera, lalu simpan atau bagikan hasilnya.
+- Timer latihan tetap bisa dipakai saat tidak ada internet.
+- Smart cube dan timer Bluetooth dibuka lewat Chrome.
 
 ## Memperbarui
 
